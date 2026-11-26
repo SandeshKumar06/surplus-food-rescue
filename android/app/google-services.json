@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "408323670268",
+    "project_id": "surplus-food-rescue-58087",
+    "storage_bucket": "surplus-food-rescue-58087.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408323670268:android:0b7a4378eebb2554401779",
+        "android_client_info": {
+          "package_name": "com.example.surplus_food_rescue"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFbKz3wsUJYzin2fMMBeMLhQtb5E9kiDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
