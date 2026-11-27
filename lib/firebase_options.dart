@@ -56,7 +56,6 @@ class DefaultFirebaseOptions {
     projectId: 'surplus-food-rescue-58087',
     storageBucket: 'surplus-food-rescue-58087.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyCiMxXePPq44wXy6I9YBxFbAB_dadtUmJM',
     appId: '1:408323670268:ios:068428aee9d96c8d401779',
@@ -65,7 +64,6 @@ class DefaultFirebaseOptions {
     storageBucket: 'surplus-food-rescue-58087.firebasestorage.app',
     iosBundleId: 'com.example.surplusFoodRescue',
   );
-
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyCiMxXePPq44wXy6I9YBxFbAB_dadtUmJM',
     appId: '1:408323670268:ios:068428aee9d96c8d401779',
